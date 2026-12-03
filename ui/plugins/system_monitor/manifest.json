@@ -1,0 +1,6 @@
+{
+  "id": "system_monitor",
+  "name": "Monitor de Sistema",
+  "entry_html": "widget.html",
+  "entry_js": "widget.js"
+}

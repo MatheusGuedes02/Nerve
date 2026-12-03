@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+</head>
+<body>
+  <div id="island" class="island state-idle">
+    <!-- Barra Compacta (Sempre Visível) -->
+    <div class="island-header">
+      <div class="status-dot"></div>
+      <canvas id="spectrumCanvas" width="140" height="26"></canvas>
+      <span id="statusLabel" class="status-label">NERVE</span>
+      <div class="quick-actions">
+        <button id="micBtn" title="Ativar Voz">🎙️</button>
+        <button id="settingsBtn" title="Configurações">⚙️</button>
+      </div>
+    </div>
+
+    <!-- Área Expandida (Hover ou Ativação por Voz) -->
+    <div class="island-body">
+      <p id="assistantText" class="assistant-text">Pronto para ajudar.</p>
+
+      <!-- Card de Confirmação para Ações Críticas -->
+      <div id="confirmCard" class="confirm-card hidden">
+        <span id="confirmMsg">Confirmar ação?</span>
+        <div class="confirm-actions">
+          <button id="confirmYes" class="btn-accent">Confirmar</button>
+          <button id="confirmNo" class="btn-ghost">Cancelar</button>
+        </div>
+      </div>
+
+      <!-- Entrada rápida de texto -->
+      <div class="command-bar">
+        <input id="cmdInput" type="text" placeholder="Digite um comando..." />
+        <button id="sendBtn" class="btn-accent">Enviar</button>
+      </div>
+
+      <!-- Container de Plugins Modulares -->
+      <div id="pluginsContainer" class="plugins-grid"></div>
+    </div>
+
+    <!-- Tela de Configurações (Tema e Chaves .env) -->
+    <div id="settingsPanel" class="settings-panel hidden">
+      <div class="settings-header">
+        <span>Configurações</span>
+        <button id="closeSettingsBtn">✕</button>
+      </div>
+      <label>Gemini API Key <input id="cfgApiKey" type="password" /></label>
+      <label>Wake Word <input id="cfgWakeWord" type="text" /></label>
+      <label>Obsidian Vault <input id="cfgVault" type="text" /></label>
+      <div class="color-row">
+        <label>Fundo <input id="cfgBg" type="color" value="#0D0D0D" /></label>
+        <label>Destaque <input id="cfgAccent" type="color" value="#E50914" /></label>
+      </div>
+      <button id="saveSettingsBtn" class="btn-accent full-width">Salvar no .env</button>
+    </div>
+  </div>
+
+  <script src="plugin_loader.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

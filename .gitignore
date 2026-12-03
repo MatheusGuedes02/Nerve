@@ -1,0 +1,85 @@
+# ==========================================
+# 1. Segredos, API Keys e Tokens OAuth
+# ==========================================
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.exemple
+
+# Google Calendar OAuth
+credentials.json
+token.json
+config/credentials.json
+config/token.json
+
+# Spotify (cache de token criado pelo spotipy)
+.cache
+.cache-*
+
+# ==========================================
+# 2. Python & Ambientes Virtuais
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+venv/
+.venv/
+env/
+ENV/
+
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# 3. Modelos de Voz (Whisper / Wake Word) e IA
+# ==========================================
+models/
+*.onnx
+*.tflite
+*.bin
+*.pt
+*.safetensors
+
+# Arquivos temporários de áudio (STT / TTS)
+*.wav
+*.mp3
+*.ogg
+*.tmp
+
+# ==========================================
+# 4. Logs e Dados Locais do Usuário
+# ==========================================
+logs/
+*.log
+*.sqlite
+*.db
+
+# ==========================================
+# 5. Qt / WebEngine / Empacotamento Windows
+# ==========================================
+*.spec
+release/
+QtWebEngine/
+Service Worker/
+GPUCache/
+
+# ==========================================
+# 6. IDEs e Sistema Operacional (Windows)
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/

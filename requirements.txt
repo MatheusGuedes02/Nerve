@@ -1,0 +1,28 @@
+# LLM Oficial (Google Gemini)
+google-genai>=1.0.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+
+# Interface Gráfica & Overlay Web
+PySide6>=6.7.0
+
+# Diagnóstico e Automação Windows
+psutil>=5.9.8
+nvidia-ml-py>=12.550.52
+pywin32>=306
+pycaw>=20240210
+comtypes>=1.4.4
+winrt-runtime>=2.1.0
+winrt-Windows.Media.Control>=2.1.0
+
+# Voz (Wake Word, STT, TTS e Áudio em Tempo Real)
+sounddevice>=0.4.7
+numpy>=1.26.4
+openwakeword>=0.6.0
+faster-whisper>=1.0.3
+edge-tts>=6.1.12
+
+# Integrações Externas (Spotify & Google Calendar)
+spotipy>=2.24.0
+google-api-python-client>=2.130.0
+google-auth-oauthlib>=1.2.0
